@@ -1,1 +1,1 @@
-MDRead
+Home | About | Project | Setup Guide v1 | Technical Docs v1 | Copyright © 2013-2017 midoks
